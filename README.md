@@ -1,4 +1,4 @@
-![](pictures\dino.gif)
+![](https://raw.githubusercontent.com/secnotes/secnotes/refs/heads/main/pictures/dino.gif)
 
 <hr>
 
