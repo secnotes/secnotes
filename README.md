@@ -17,7 +17,8 @@
 * 🎓  https://secnotes.github.io/gaokao/:  高考投档线查询 (Gaokao).
 * 📅  https://secnotes.github.io/calendar/:  万年历 (Calendar).
 * 🌤️  https://secnotes.github.io/weather/:  天气查询 (Weather).
-* ✈️  https://secnotes.github.io/travel/:  旅行规划 (Travel).
+* 🧭  https://secnotes.github.io/travel/:  旅行规划 (Travel).
+* 📱  https://secnotes.github.io/mobile-os-museum/:  移动操作系统博物馆 (Mobile OS Museum).
 
 <hr>
 
